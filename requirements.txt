@@ -1,0 +1,8 @@
+PyQt5
+opencv-python
+Pillow
+numpy
+transformers
+torch
+torchvision
+timm
